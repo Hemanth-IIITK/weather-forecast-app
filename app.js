@@ -77,7 +77,7 @@ input.addEventListener("input",async ()=>
       div.innerHTML = `${places[i].name}, ${places[i].region}, ${places[i].country}`;
 
  div.addEventListener("click", () => {
-    input.value = places[i].name;
+    input.value = `${places[i].name}, ${places[i].region}, ${places[i].country}`;
     input.focus();          
     
 });

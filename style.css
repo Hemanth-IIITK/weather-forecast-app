@@ -1,0 +1,56 @@
+body{
+   text-align: center; 
+  background-image: url("image.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  
+}
+h1{
+   color: #1E3A8A;
+    font-size: 75px;
+}
+input{
+    width: 250px;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    padding-left: 15px;
+    font-size: 16px;
+    box-shadow: 1px 3px 10px rgba(0,0,0,0.15);
+}
+button:hover{
+    background-color: #1D4ED8;
+}
+button{
+    height: 40px;
+    padding: 0 20px;
+    border: none;
+    border-radius: 10px;
+    
+    
+    font-size: 16px;
+    cursor: pointer;
+}
+.forecast{
+    border: 2px solid white;
+    background-color: white;
+    margin: 20px;
+    border-radius: 10px;
+    padding: 5px;
+}
+.forecast:hover{
+    transform: translateY(-10px) scale(1.15);
+
+}
+.suggestions{
+    width: 300px;
+    position: relative;
+    left: 640px;
+    background-color: white;
+    border-bottom: 2px solid black;
+}
+.suggestions:hover{
+    border-bottom: 2px solid white;
+    background-color: aqua;
+    cursor: pointer;
+}
